@@ -26,7 +26,6 @@ const completed = computed({
         return !!props.todo.completed
     },
     set(value) {
-        console.log('set todo completed', props.todo.id, value)
         setTodoCompleted(props.list, props.todo.id, value)
     },
 })

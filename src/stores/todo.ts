@@ -16,6 +16,11 @@ export const useTodoStore = defineStore('todo', () => {
     })
   }
 
+  function deleteTodoList(listID: string) {
+    const index = lists.value.findIndex(({ id }) => id === listID)
+    if (index > -1) lists.value.splice(index, 1)
+  }
+
   function createTodo(listID: string, title?: string) {
     const list = lists.value.find(({ id }) => id === listID);
     if (list) {
@@ -41,6 +46,7 @@ export const useTodoStore = defineStore('todo', () => {
     lists,
     createTodo,
     createTodoList,
+    deleteTodoList,
     setTodoCompleted,
   }
 })

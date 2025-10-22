@@ -3,7 +3,6 @@
 </template>
 
 <script setup lang="ts">
-import { useTodoStore } from '@/stores/todo';
 import { ref } from 'vue';
 
 const value = ref('')
